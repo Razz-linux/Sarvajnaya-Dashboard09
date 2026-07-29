@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap');
+
+html, body, [data-testid="stAppViewContainer"], .stApp {
+    font-family: 'Inter', 'Poppins', sans-serif;
+}
+
+.block-container {
+    padding-top: 0 !important;
+    padding-bottom: 2rem !important;
+    position: relative;
+    z-index: 1;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.sv-login-outer { 
+    width: 100%; 
+    position: relative;
+    z-index: 10;
+}
+
+/* Glassmorphism Login Card */
+.st-key-login_card {
+    width: 100%;
+    max-width: 450px;
+    margin: 0 auto;
+    padding: 2.5rem;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    animation: sv-fade-in 0.8s ease-out;
+}
+
+@keyframes sv-fade-in {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+.sv-person-icon-wrap { 
+    text-align: center; 
+    margin-bottom: 1rem; 
+}
+
+.sv-login-heading {
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 2rem;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+/* Input Styles */
+.st-key-login_card [data-baseweb="input"] {
+    background: rgba(255, 255, 255, 0.9) !important;
+    border: none !important;
+    border-radius: 10px !important;
+    padding: 5px 10px !important;
+}
+
+.st-key-login_card label {
+    color: #ffffff !important;
+    font-weight: 500 !important;
+    margin-bottom: 5px !important;
+}
+
+/* Button Styles */
+.st-key-login_submit_btn button {
+    background: #007bff !important;
+    color: white !important;
+    font-weight: 600 !important;
+    border-radius: 10px !important;
+    padding: 0.75rem !important;
+    border: none !important;
+    margin-top: 1rem;
+    transition: all 0.3s ease;
+}
+
+.st-key-login_submit_btn button:hover {
+    background: #0056b3 !important;
+    box-shadow: 0 4px 12px rgba(0, 123, 255, 0.4);
+    transform: translateY(-2px);
+}
+
+.st-key-toggle_pw_btn button {
+    color: #ffffff !important;
+    background: transparent !important;
+    border: none !important;
+}
+
+.st-key-forgot_pw_btn button {
+    color: #ffffff !important;
+    font-size: 0.85rem !important;
+    text-decoration: underline !important;
+}
+
+.st-key-login_card [data-testid="stCheckbox"] label p {
+    color: #ffffff !important;
+}
+
+.sv-login-footer {
+    text-align: center;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 0.8rem;
+    margin-top: 2rem;
+}
+
+.sv-spacer { height: 1rem; }
